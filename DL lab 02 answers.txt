@@ -1,0 +1,11 @@
+1.) * Iterations increase the prediction accuracy increases
+
+-------------------------------------------------------------------------------------------------------------------
+
+2.) * The accuracy is increased and loss is decreased
+	 3-6 shows dramatic increase
+    
+    * The pattern shows diminishing returns. From 1→5 units, accuracy jumps significantly as the model gains capacity 
+      to capture decision boundaries. Beyond 5 units, improvements taper off 
+
+---------------------------------------------------------------------------------------------------------------------
